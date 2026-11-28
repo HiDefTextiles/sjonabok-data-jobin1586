@@ -1,0 +1,4187 @@
+{
+  "toolkit_revision": "b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720",
+  "archive_item": "jobin-1586-new-kuenstlichs-bpt-6k-1510853j",
+  "pages": [
+    {
+      "page": "n0",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n0/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        6400
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n1",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n1/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        6400
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n2",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n2/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3462
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/jobin1586/n2.jpg', '/tmp/sjonabok-editions/jobin1586/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n3",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n3/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3369
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n4",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n4/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3278
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n5",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n5/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3398
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n6",
+      "scan_page_type": "Title",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n6/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3377
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/jobin1586/n6.jpg', '/tmp/sjonabok-editions/jobin1586/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n7",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n7/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3372
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n8",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n8/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3414
+      ],
+      "candidates": [
+        {
+          "name": "n8_b1",
+          "box": [
+            2151,
+            1521,
+            3426,
+            2773
+          ],
+          "angle": -1.0000000000000053,
+          "rows": 6,
+          "cols": 15,
+          "pitch_x": 87.63,
+          "pitch_y": 87.63,
+          "threshold": 0.678,
+          "uncertain": 22,
+          "fill": 0.744
+        },
+        {
+          "name": "n8_b2",
+          "box": [
+            2151,
+            1521,
+            3426,
+            2773
+          ],
+          "angle": -1.0000000000000053,
+          "rows": 6,
+          "cols": 15,
+          "pitch_x": 87.63,
+          "pitch_y": 87.63,
+          "threshold": 0.678,
+          "uncertain": 22,
+          "fill": 0.756
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n9",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n9/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3443
+      ],
+      "candidates": [
+        {
+          "name": "n9_b1",
+          "box": [
+            585,
+            2122,
+            3759,
+            2697
+          ],
+          "angle": 0.6999999999999886,
+          "rows": 35,
+          "cols": 228,
+          "pitch_x": 13.89,
+          "pitch_y": 13.89,
+          "threshold": 0.533,
+          "uncertain": 1592,
+          "fill": 0.569
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n10",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n10/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1707
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n10_b1",
+          "box": [
+            129,
+            129,
+            2007,
+            1572
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 95,
+          "cols": 155,
+          "pitch_x": 12.17,
+          "pitch_y": 12.17,
+          "threshold": 0.51,
+          "uncertain": 2094,
+          "fill": 0.516,
+          "grid_id": "jobin1586_10_p1"
+        },
+        {
+          "name": "n10_b2",
+          "box": [
+            129,
+            129,
+            2007,
+            1572
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 10,
+          "cols": 153,
+          "pitch_x": 12.17,
+          "pitch_y": 12.17,
+          "threshold": 0.51,
+          "uncertain": 237,
+          "fill": 0.493,
+          "grid_id": "jobin1586_10_p2"
+        },
+        {
+          "name": "n10_b3",
+          "box": [
+            129,
+            129,
+            2007,
+            1572
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 7,
+          "cols": 157,
+          "pitch_x": 12.17,
+          "pitch_y": 12.17,
+          "threshold": 0.51,
+          "uncertain": 29,
+          "fill": 0.083,
+          "grid_id": "jobin1586_10_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n11",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n11/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3443
+      ],
+      "candidates": [
+        {
+          "name": "n11_b1",
+          "box": [
+            4159,
+            235,
+            4267,
+            2979
+          ],
+          "angle": -0.7500000000000062,
+          "rows": 87,
+          "cols": 4,
+          "pitch_x": 25.48,
+          "pitch_y": 25.48,
+          "threshold": 0.463,
+          "uncertain": 65,
+          "fill": 0.48
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n12",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n12/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1707
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n12_b1",
+          "box": [
+            0,
+            37,
+            1926,
+            1557
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 116,
+          "cols": 160,
+          "pitch_x": 12.19,
+          "pitch_y": 12.19,
+          "threshold": 0.494,
+          "uncertain": 3359,
+          "fill": 0.425,
+          "grid_id": "jobin1586_12_p1"
+        },
+        {
+          "name": "n12_b2",
+          "box": [
+            0,
+            37,
+            1926,
+            1557
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 7,
+          "cols": 160,
+          "pitch_x": 12.19,
+          "pitch_y": 12.19,
+          "threshold": 0.494,
+          "uncertain": 21,
+          "fill": 0.027,
+          "grid_id": "jobin1586_12_p2"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n13",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n13/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3414
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n14",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n14/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1707
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n14_b1",
+          "box": [
+            74,
+            82,
+            1949,
+            1509
+          ],
+          "angle": -0.800000000000006,
+          "rows": 109,
+          "cols": 156,
+          "pitch_x": 12.36,
+          "pitch_y": 12.36,
+          "threshold": 0.486,
+          "uncertain": 2714,
+          "fill": 0.481,
+          "grid_id": "jobin1586_14_p1"
+        },
+        {
+          "name": "n14_b2",
+          "box": [
+            74,
+            82,
+            1949,
+            1509
+          ],
+          "angle": -0.800000000000006,
+          "rows": 6,
+          "cols": 156,
+          "pitch_x": 12.36,
+          "pitch_y": 12.36,
+          "threshold": 0.486,
+          "uncertain": 20,
+          "fill": 0.017,
+          "grid_id": "jobin1586_14_p2"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n15",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n15/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3462
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n16",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n16/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1707
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n16_b1",
+          "box": [
+            95,
+            106,
+            1959,
+            1544
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 113,
+          "cols": 156,
+          "pitch_x": 11.96,
+          "pitch_y": 11.96,
+          "threshold": 0.486,
+          "uncertain": 3031,
+          "fill": 0.469,
+          "grid_id": "jobin1586_16_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n17",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n17/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3411
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n18",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n18/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1707
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n18_b1",
+          "box": [
+            102,
+            90,
+            1999,
+            1537
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 51,
+          "cols": 156,
+          "pitch_x": 12.3,
+          "pitch_y": 12.3,
+          "threshold": 0.467,
+          "uncertain": 1249,
+          "fill": 0.523,
+          "grid_id": "jobin1586_18_p1"
+        },
+        {
+          "name": "n18_b2",
+          "box": [
+            102,
+            90,
+            1999,
+            1537
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 6,
+          "cols": 156,
+          "pitch_x": 12.3,
+          "pitch_y": 12.3,
+          "threshold": 0.467,
+          "uncertain": 52,
+          "fill": 0.424,
+          "grid_id": "jobin1586_18_p2"
+        },
+        {
+          "name": "n18_b3",
+          "box": [
+            102,
+            90,
+            1999,
+            1537
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 56,
+          "cols": 156,
+          "pitch_x": 12.3,
+          "pitch_y": 12.3,
+          "threshold": 0.467,
+          "uncertain": 1094,
+          "fill": 0.473,
+          "grid_id": "jobin1586_18_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n19",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n19/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3435
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n20",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n20/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1701
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n20_b1",
+          "box": [
+            0,
+            87,
+            1910,
+            1536
+          ],
+          "angle": 0.7499999999999885,
+          "rows": 106,
+          "cols": 161,
+          "pitch_x": 11.98,
+          "pitch_y": 11.98,
+          "threshold": 0.498,
+          "uncertain": 1953,
+          "fill": 0.5,
+          "grid_id": "jobin1586_20_p1"
+        },
+        {
+          "name": "n20_b2",
+          "box": [
+            0,
+            87,
+            1910,
+            1536
+          ],
+          "angle": 0.7499999999999885,
+          "rows": 7,
+          "cols": 161,
+          "pitch_x": 11.98,
+          "pitch_y": 11.98,
+          "threshold": 0.498,
+          "uncertain": 46,
+          "fill": 0.051,
+          "grid_id": "jobin1586_20_p2"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n21",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n21/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3435
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n22",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n22/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1701
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n22_b1",
+          "box": [
+            78,
+            85,
+            1918,
+            1507
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 58,
+          "cols": 154,
+          "pitch_x": 12.25,
+          "pitch_y": 12.25,
+          "threshold": 0.443,
+          "uncertain": 979,
+          "fill": 0.551,
+          "grid_id": "jobin1586_22_p1"
+        },
+        {
+          "name": "n22_b2",
+          "box": [
+            78,
+            85,
+            1918,
+            1507
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 44,
+          "cols": 155,
+          "pitch_x": 12.25,
+          "pitch_y": 12.25,
+          "threshold": 0.443,
+          "uncertain": 491,
+          "fill": 0.537,
+          "grid_id": "jobin1586_22_p2"
+        },
+        {
+          "name": "n22_b3",
+          "box": [
+            78,
+            85,
+            1918,
+            1507
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 7,
+          "cols": 155,
+          "pitch_x": 12.25,
+          "pitch_y": 12.25,
+          "threshold": 0.443,
+          "uncertain": 24,
+          "fill": 0.012,
+          "grid_id": "jobin1586_22_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n23",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n23/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3435
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/jobin1586/n23.jpg', '/tmp/sjonabok-editions/jobin1586/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n24",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n24/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1701
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n24_b1",
+          "box": [
+            98,
+            110,
+            1936,
+            1534
+          ],
+          "angle": 0.24999999999999023,
+          "rows": 76,
+          "cols": 156,
+          "pitch_x": 11.97,
+          "pitch_y": 11.97,
+          "threshold": 0.475,
+          "uncertain": 1435,
+          "fill": 0.509,
+          "grid_id": "jobin1586_24_p1"
+        },
+        {
+          "name": "n24_b2",
+          "box": [
+            98,
+            110,
+            1936,
+            1534
+          ],
+          "angle": 0.24999999999999023,
+          "rows": 36,
+          "cols": 156,
+          "pitch_x": 11.97,
+          "pitch_y": 11.97,
+          "threshold": 0.475,
+          "uncertain": 428,
+          "fill": 0.477,
+          "grid_id": "jobin1586_24_p2"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n25",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n25/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3408
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/jobin1586/n25.jpg', '/tmp/sjonabok-editions/jobin1586/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n26",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n26/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1701
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n26_b1",
+          "box": [
+            95,
+            118,
+            1938,
+            1524
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 104,
+          "cols": 153,
+          "pitch_x": 12.51,
+          "pitch_y": 12.51,
+          "threshold": 0.431,
+          "uncertain": 2100,
+          "fill": 0.514,
+          "grid_id": "jobin1586_26_p1"
+        },
+        {
+          "name": "n26_b2",
+          "box": [
+            95,
+            118,
+            1938,
+            1524
+          ],
+          "angle": -0.5000000000000071,
+          "rows": 7,
+          "cols": 153,
+          "pitch_x": 12.51,
+          "pitch_y": 12.51,
+          "threshold": 0.431,
+          "uncertain": 36,
+          "fill": 0.037,
+          "grid_id": "jobin1586_26_p2"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n27",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n27/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3462
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/jobin1586/n27.jpg', '/tmp/sjonabok-editions/jobin1586/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n28",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n28/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1694
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n28_b1",
+          "box": [
+            82,
+            90,
+            1921,
+            1515
+          ],
+          "angle": 0.8999999999999879,
+          "rows": 23,
+          "cols": 155,
+          "pitch_x": 11.95,
+          "pitch_y": 11.95,
+          "threshold": 0.49,
+          "uncertain": 228,
+          "fill": 0.493,
+          "grid_id": "jobin1586_28_p1"
+        },
+        {
+          "name": "n28_b2",
+          "box": [
+            82,
+            90,
+            1921,
+            1515
+          ],
+          "angle": 0.8999999999999879,
+          "rows": 78,
+          "cols": 155,
+          "pitch_x": 11.95,
+          "pitch_y": 11.95,
+          "threshold": 0.49,
+          "uncertain": 1844,
+          "fill": 0.549,
+          "grid_id": "jobin1586_28_p2"
+        },
+        {
+          "name": "n28_b3",
+          "box": [
+            82,
+            90,
+            1921,
+            1515
+          ],
+          "angle": 0.8999999999999879,
+          "rows": 8,
+          "cols": 155,
+          "pitch_x": 11.95,
+          "pitch_y": 11.95,
+          "threshold": 0.49,
+          "uncertain": 128,
+          "fill": 0.111,
+          "grid_id": "jobin1586_28_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n29",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n29/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3487
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n30",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n30/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1711
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n30_b1",
+          "box": [
+            99,
+            105,
+            1935,
+            1552
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 27,
+          "cols": 153,
+          "pitch_x": 12.46,
+          "pitch_y": 12.46,
+          "threshold": 0.412,
+          "uncertain": 313,
+          "fill": 0.492,
+          "grid_id": "jobin1586_30_p1"
+        },
+        {
+          "name": "n30_b2",
+          "box": [
+            99,
+            105,
+            1935,
+            1552
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 36,
+          "cols": 152,
+          "pitch_x": 12.46,
+          "pitch_y": 12.46,
+          "threshold": 0.412,
+          "uncertain": 749,
+          "fill": 0.5,
+          "grid_id": "jobin1586_30_p2"
+        },
+        {
+          "name": "n30_b3",
+          "box": [
+            99,
+            105,
+            1935,
+            1552
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 40,
+          "cols": 152,
+          "pitch_x": 12.46,
+          "pitch_y": 12.46,
+          "threshold": 0.412,
+          "uncertain": 581,
+          "fill": 0.531,
+          "grid_id": "jobin1586_30_p3"
+        },
+        {
+          "name": "n30_b4",
+          "box": [
+            99,
+            105,
+            1935,
+            1552
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 8,
+          "cols": 153,
+          "pitch_x": 12.46,
+          "pitch_y": 12.46,
+          "threshold": 0.412,
+          "uncertain": 96,
+          "fill": 0.151,
+          "grid_id": "jobin1586_30_p4"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n31",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n31/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3487
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/jobin1586/n31.jpg', '/tmp/sjonabok-editions/jobin1586/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n32",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n32/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1711
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n32_b1",
+          "box": [
+            102,
+            116,
+            1953,
+            1543
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 104,
+          "cols": 153,
+          "pitch_x": 12.09,
+          "pitch_y": 12.09,
+          "threshold": 0.482,
+          "uncertain": 1160,
+          "fill": 0.488,
+          "grid_id": "jobin1586_32_p1"
+        },
+        {
+          "name": "n32_b2",
+          "box": [
+            102,
+            116,
+            1953,
+            1543
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 7,
+          "cols": 154,
+          "pitch_x": 12.09,
+          "pitch_y": 12.09,
+          "threshold": 0.482,
+          "uncertain": 25,
+          "fill": 0.025,
+          "grid_id": "jobin1586_32_p2"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n33",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n33/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3487
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n34",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n34/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1711
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n34_b1",
+          "box": [
+            116,
+            114,
+            1964,
+            1529
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 40,
+          "cols": 152,
+          "pitch_x": 12.25,
+          "pitch_y": 12.25,
+          "threshold": 0.412,
+          "uncertain": 553,
+          "fill": 0.507,
+          "grid_id": "jobin1586_34_p1"
+        },
+        {
+          "name": "n34_b2",
+          "box": [
+            116,
+            114,
+            1964,
+            1529
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 21,
+          "cols": 152,
+          "pitch_x": 12.25,
+          "pitch_y": 12.25,
+          "threshold": 0.412,
+          "uncertain": 133,
+          "fill": 0.48,
+          "grid_id": "jobin1586_34_p2"
+        },
+        {
+          "name": "n34_b3",
+          "box": [
+            116,
+            114,
+            1964,
+            1529
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 46,
+          "cols": 153,
+          "pitch_x": 12.25,
+          "pitch_y": 12.25,
+          "threshold": 0.412,
+          "uncertain": 667,
+          "fill": 0.511,
+          "grid_id": "jobin1586_34_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n35",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n35/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3457
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/jobin1586/n35.jpg', '/tmp/sjonabok-editions/jobin1586/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n36",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n36/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1711
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n36_b1",
+          "box": [
+            112,
+            112,
+            1953,
+            1560
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 4,
+          "cols": 153,
+          "pitch_x": 12.09,
+          "pitch_y": 12.09,
+          "threshold": 0.455,
+          "uncertain": 19,
+          "fill": 0.225,
+          "grid_id": "jobin1586_36_p1"
+        },
+        {
+          "name": "n36_b2",
+          "box": [
+            112,
+            112,
+            1953,
+            1560
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 41,
+          "cols": 151,
+          "pitch_x": 12.09,
+          "pitch_y": 12.09,
+          "threshold": 0.455,
+          "uncertain": 665,
+          "fill": 0.475,
+          "grid_id": "jobin1586_36_p2"
+        },
+        {
+          "name": "n36_b3",
+          "box": [
+            112,
+            112,
+            1953,
+            1560
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 20,
+          "cols": 152,
+          "pitch_x": 12.09,
+          "pitch_y": 12.09,
+          "threshold": 0.455,
+          "uncertain": 87,
+          "fill": 0.455,
+          "grid_id": "jobin1586_36_p3"
+        },
+        {
+          "name": "n36_b4",
+          "box": [
+            112,
+            112,
+            1953,
+            1560
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 20,
+          "cols": 151,
+          "pitch_x": 12.09,
+          "pitch_y": 12.09,
+          "threshold": 0.455,
+          "uncertain": 382,
+          "fill": 0.487,
+          "grid_id": "jobin1586_36_p4"
+        },
+        {
+          "name": "n36_b5",
+          "box": [
+            112,
+            112,
+            1953,
+            1560
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 18,
+          "cols": 150,
+          "pitch_x": 12.09,
+          "pitch_y": 12.09,
+          "threshold": 0.455,
+          "uncertain": 411,
+          "fill": 0.57,
+          "grid_id": "jobin1586_36_p5"
+        },
+        {
+          "name": "n36_b6",
+          "box": [
+            112,
+            112,
+            1953,
+            1560
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 7,
+          "cols": 153,
+          "pitch_x": 12.09,
+          "pitch_y": 12.09,
+          "threshold": 0.455,
+          "uncertain": 46,
+          "fill": 0.06,
+          "grid_id": "jobin1586_36_p6"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n37",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n37/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3457
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n38",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n38/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1711
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n38_b1",
+          "box": [
+            92,
+            151,
+            1922,
+            1551
+          ],
+          "angle": 0.599999999999989,
+          "rows": 46,
+          "cols": 153,
+          "pitch_x": 12.3,
+          "pitch_y": 12.3,
+          "threshold": 0.431,
+          "uncertain": 411,
+          "fill": 0.541,
+          "grid_id": "jobin1586_38_p1"
+        },
+        {
+          "name": "n38_b2",
+          "box": [
+            92,
+            151,
+            1922,
+            1551
+          ],
+          "angle": 0.599999999999989,
+          "rows": 13,
+          "cols": 152,
+          "pitch_x": 12.3,
+          "pitch_y": 12.3,
+          "threshold": 0.431,
+          "uncertain": 125,
+          "fill": 0.536,
+          "grid_id": "jobin1586_38_p2"
+        },
+        {
+          "name": "n38_b3",
+          "box": [
+            92,
+            151,
+            1922,
+            1551
+          ],
+          "angle": 0.599999999999989,
+          "rows": 43,
+          "cols": 152,
+          "pitch_x": 12.3,
+          "pitch_y": 12.3,
+          "threshold": 0.431,
+          "uncertain": 498,
+          "fill": 0.472,
+          "grid_id": "jobin1586_38_p3"
+        },
+        {
+          "name": "n38_b4",
+          "box": [
+            92,
+            151,
+            1922,
+            1551
+          ],
+          "angle": 0.599999999999989,
+          "rows": 6,
+          "cols": 153,
+          "pitch_x": 12.3,
+          "pitch_y": 12.3,
+          "threshold": 0.431,
+          "uncertain": 4,
+          "fill": 0.016,
+          "grid_id": "jobin1586_38_p4"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n39",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n39/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3457
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n40",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n40/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1711
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n40_b1",
+          "box": [
+            99,
+            131,
+            1939,
+            1537
+          ],
+          "angle": 0.14999999999999059,
+          "rows": 50,
+          "cols": 155,
+          "pitch_x": 11.96,
+          "pitch_y": 11.96,
+          "threshold": 0.455,
+          "uncertain": 797,
+          "fill": 0.554,
+          "grid_id": "jobin1586_40_p1"
+        },
+        {
+          "name": "n40_b2",
+          "box": [
+            99,
+            131,
+            1939,
+            1537
+          ],
+          "angle": 0.14999999999999059,
+          "rows": 14,
+          "cols": 154,
+          "pitch_x": 11.96,
+          "pitch_y": 11.96,
+          "threshold": 0.455,
+          "uncertain": 106,
+          "fill": 0.551,
+          "grid_id": "jobin1586_40_p2"
+        },
+        {
+          "name": "n40_b3",
+          "box": [
+            99,
+            131,
+            1939,
+            1537
+          ],
+          "angle": 0.14999999999999059,
+          "rows": 36,
+          "cols": 154,
+          "pitch_x": 11.96,
+          "pitch_y": 11.96,
+          "threshold": 0.455,
+          "uncertain": 955,
+          "fill": 0.529,
+          "grid_id": "jobin1586_40_p3"
+        },
+        {
+          "name": "n40_b4",
+          "box": [
+            99,
+            131,
+            1939,
+            1537
+          ],
+          "angle": 0.14999999999999059,
+          "rows": 6,
+          "cols": 155,
+          "pitch_x": 11.96,
+          "pitch_y": 11.96,
+          "threshold": 0.455,
+          "uncertain": 13,
+          "fill": 0.017,
+          "grid_id": "jobin1586_40_p4"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n41",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n41/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3457
+      ],
+      "candidates": [
+        {
+          "name": "n41_b1",
+          "box": [
+            223,
+            1857,
+            1549,
+            2870
+          ],
+          "angle": 1.9499999999999842,
+          "rows": 61,
+          "cols": 82,
+          "pitch_x": 16.27,
+          "pitch_y": 16.27,
+          "threshold": 0.678,
+          "uncertain": 1834,
+          "fill": 0.476
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n42",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n42/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1711
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n42_b1",
+          "box": [
+            100,
+            136,
+            1925,
+            1534
+          ],
+          "angle": 0.599999999999989,
+          "rows": 12,
+          "cols": 154,
+          "pitch_x": 12.02,
+          "pitch_y": 12.02,
+          "threshold": 0.427,
+          "uncertain": 108,
+          "fill": 0.557,
+          "grid_id": "jobin1586_42_p1"
+        },
+        {
+          "name": "n42_b2",
+          "box": [
+            100,
+            136,
+            1925,
+            1534
+          ],
+          "angle": 0.599999999999989,
+          "rows": 22,
+          "cols": 154,
+          "pitch_x": 12.02,
+          "pitch_y": 12.02,
+          "threshold": 0.427,
+          "uncertain": 197,
+          "fill": 0.535,
+          "grid_id": "jobin1586_42_p2"
+        },
+        {
+          "name": "n42_b3",
+          "box": [
+            100,
+            136,
+            1925,
+            1534
+          ],
+          "angle": 0.599999999999989,
+          "rows": 36,
+          "cols": 153,
+          "pitch_x": 12.02,
+          "pitch_y": 12.02,
+          "threshold": 0.427,
+          "uncertain": 300,
+          "fill": 0.508,
+          "grid_id": "jobin1586_42_p3"
+        },
+        {
+          "name": "n42_b4",
+          "box": [
+            100,
+            136,
+            1925,
+            1534
+          ],
+          "angle": 0.599999999999989,
+          "rows": 26,
+          "cols": 153,
+          "pitch_x": 12.02,
+          "pitch_y": 12.02,
+          "threshold": 0.427,
+          "uncertain": 339,
+          "fill": 0.585,
+          "grid_id": "jobin1586_42_p4"
+        },
+        {
+          "name": "n42_b5",
+          "box": [
+            100,
+            136,
+            1925,
+            1534
+          ],
+          "angle": 0.599999999999989,
+          "rows": 6,
+          "cols": 154,
+          "pitch_x": 12.02,
+          "pitch_y": 12.02,
+          "threshold": 0.427,
+          "uncertain": 13,
+          "fill": 0.024,
+          "grid_id": "jobin1586_42_p5"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n43",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n43/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3457
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n44",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n44/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1683
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n44_b1",
+          "box": [
+            105,
+            138,
+            1943,
+            1518
+          ],
+          "angle": 0.599999999999989,
+          "rows": 33,
+          "cols": 157,
+          "pitch_x": 11.8,
+          "pitch_y": 11.8,
+          "threshold": 0.443,
+          "uncertain": 547,
+          "fill": 0.542,
+          "grid_id": "jobin1586_44_p1"
+        },
+        {
+          "name": "n44_b2",
+          "box": [
+            105,
+            138,
+            1943,
+            1518
+          ],
+          "angle": 0.599999999999989,
+          "rows": 29,
+          "cols": 157,
+          "pitch_x": 11.8,
+          "pitch_y": 11.8,
+          "threshold": 0.443,
+          "uncertain": 280,
+          "fill": 0.446,
+          "grid_id": "jobin1586_44_p2"
+        },
+        {
+          "name": "n44_b3",
+          "box": [
+            105,
+            138,
+            1943,
+            1518
+          ],
+          "angle": 0.599999999999989,
+          "rows": 38,
+          "cols": 157,
+          "pitch_x": 11.8,
+          "pitch_y": 11.8,
+          "threshold": 0.443,
+          "uncertain": 520,
+          "fill": 0.501,
+          "grid_id": "jobin1586_44_p3"
+        },
+        {
+          "name": "n44_b4",
+          "box": [
+            105,
+            138,
+            1943,
+            1518
+          ],
+          "angle": 0.599999999999989,
+          "rows": 6,
+          "cols": 157,
+          "pitch_x": 11.8,
+          "pitch_y": 11.8,
+          "threshold": 0.443,
+          "uncertain": 23,
+          "fill": 0.013,
+          "grid_id": "jobin1586_44_p4"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n45",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n45/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3457
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n46",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n46/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1683
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n46_b1",
+          "box": [
+            73,
+            139,
+            1929,
+            1549
+          ],
+          "angle": 1.699999999999985,
+          "rows": 21,
+          "cols": 153,
+          "pitch_x": 12.42,
+          "pitch_y": 12.42,
+          "threshold": 0.455,
+          "uncertain": 515,
+          "fill": 0.554,
+          "grid_id": "jobin1586_46_p1"
+        },
+        {
+          "name": "n46_b2",
+          "box": [
+            73,
+            139,
+            1929,
+            1549
+          ],
+          "angle": 1.699999999999985,
+          "rows": 47,
+          "cols": 153,
+          "pitch_x": 12.42,
+          "pitch_y": 12.42,
+          "threshold": 0.455,
+          "uncertain": 1346,
+          "fill": 0.584,
+          "grid_id": "jobin1586_46_p2"
+        },
+        {
+          "name": "n46_b3",
+          "box": [
+            73,
+            139,
+            1929,
+            1549
+          ],
+          "angle": 1.699999999999985,
+          "rows": 39,
+          "cols": 153,
+          "pitch_x": 12.42,
+          "pitch_y": 12.42,
+          "threshold": 0.455,
+          "uncertain": 777,
+          "fill": 0.523,
+          "grid_id": "jobin1586_46_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n47",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n47/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3457
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/jobin1586/n47.jpg', '/tmp/sjonabok-editions/jobin1586/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n48",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n48/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1683
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n48_b1",
+          "box": [
+            82,
+            122,
+            1920,
+            1540
+          ],
+          "angle": 0.7499999999999885,
+          "rows": 25,
+          "cols": 154,
+          "pitch_x": 11.94,
+          "pitch_y": 11.94,
+          "threshold": 0.443,
+          "uncertain": 596,
+          "fill": 0.549,
+          "grid_id": "jobin1586_48_p1"
+        },
+        {
+          "name": "n48_b2",
+          "box": [
+            82,
+            122,
+            1920,
+            1540
+          ],
+          "angle": 0.7499999999999885,
+          "rows": 11,
+          "cols": 154,
+          "pitch_x": 11.94,
+          "pitch_y": 11.94,
+          "threshold": 0.443,
+          "uncertain": 97,
+          "fill": 0.605,
+          "grid_id": "jobin1586_48_p2"
+        },
+        {
+          "name": "n48_b3",
+          "box": [
+            82,
+            122,
+            1920,
+            1540
+          ],
+          "angle": 0.7499999999999885,
+          "rows": 17,
+          "cols": 154,
+          "pitch_x": 11.94,
+          "pitch_y": 11.94,
+          "threshold": 0.443,
+          "uncertain": 156,
+          "fill": 0.469,
+          "grid_id": "jobin1586_48_p3"
+        },
+        {
+          "name": "n48_b4",
+          "box": [
+            82,
+            122,
+            1920,
+            1540
+          ],
+          "angle": 0.7499999999999885,
+          "rows": 18,
+          "cols": 153,
+          "pitch_x": 11.94,
+          "pitch_y": 11.94,
+          "threshold": 0.443,
+          "uncertain": 240,
+          "fill": 0.601,
+          "grid_id": "jobin1586_48_p4"
+        },
+        {
+          "name": "n48_b5",
+          "box": [
+            82,
+            122,
+            1920,
+            1540
+          ],
+          "angle": 0.7499999999999885,
+          "rows": 23,
+          "cols": 153,
+          "pitch_x": 11.94,
+          "pitch_y": 11.94,
+          "threshold": 0.443,
+          "uncertain": 255,
+          "fill": 0.436,
+          "grid_id": "jobin1586_48_p5"
+        },
+        {
+          "name": "n48_b6",
+          "box": [
+            82,
+            122,
+            1920,
+            1540
+          ],
+          "angle": 0.7499999999999885,
+          "rows": 12,
+          "cols": 154,
+          "pitch_x": 11.94,
+          "pitch_y": 11.94,
+          "threshold": 0.443,
+          "uncertain": 146,
+          "fill": 0.213,
+          "grid_id": "jobin1586_48_p6"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n49",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n49/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3479
+      ],
+      "candidates": [
+        {
+          "name": "n49_b1",
+          "box": [
+            2248,
+            1301,
+            4267,
+            3160
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 126,
+          "cols": 137,
+          "pitch_x": 14.74,
+          "pitch_y": 14.74,
+          "threshold": 0.682,
+          "uncertain": 6775,
+          "fill": 0.382
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n50",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n50/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1683
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n50_b1",
+          "box": [
+            0,
+            110,
+            1925,
+            1545
+          ],
+          "angle": 1.5999999999999854,
+          "rows": 5,
+          "cols": 162,
+          "pitch_x": 11.99,
+          "pitch_y": 11.99,
+          "threshold": 0.431,
+          "uncertain": 9,
+          "fill": 0.094,
+          "grid_id": "jobin1586_50_p1"
+        },
+        {
+          "name": "n50_b2",
+          "box": [
+            0,
+            110,
+            1925,
+            1545
+          ],
+          "angle": 1.5999999999999854,
+          "rows": 41,
+          "cols": 159,
+          "pitch_x": 11.99,
+          "pitch_y": 11.99,
+          "threshold": 0.431,
+          "uncertain": 855,
+          "fill": 0.555,
+          "grid_id": "jobin1586_50_p2"
+        },
+        {
+          "name": "n50_b3",
+          "box": [
+            0,
+            110,
+            1925,
+            1545
+          ],
+          "angle": 1.5999999999999854,
+          "rows": 18,
+          "cols": 158,
+          "pitch_x": 11.99,
+          "pitch_y": 11.99,
+          "threshold": 0.431,
+          "uncertain": 240,
+          "fill": 0.435,
+          "grid_id": "jobin1586_50_p3"
+        },
+        {
+          "name": "n50_b4",
+          "box": [
+            0,
+            110,
+            1925,
+            1545
+          ],
+          "angle": 1.5999999999999854,
+          "rows": 50,
+          "cols": 162,
+          "pitch_x": 11.99,
+          "pitch_y": 11.99,
+          "threshold": 0.431,
+          "uncertain": 775,
+          "fill": 0.483,
+          "grid_id": "jobin1586_50_p4"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n51",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n51/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3457
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/jobin1586/n51.jpg', '/tmp/sjonabok-editions/jobin1586/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n52",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n52/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1694
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n52_b1",
+          "box": [
+            98,
+            139,
+            1968,
+            1543
+          ],
+          "angle": 0.9499999999999877,
+          "rows": 56,
+          "cols": 157,
+          "pitch_x": 12.1,
+          "pitch_y": 12.1,
+          "threshold": 0.467,
+          "uncertain": 1132,
+          "fill": 0.576,
+          "grid_id": "jobin1586_52_p1"
+        },
+        {
+          "name": "n52_b2",
+          "box": [
+            98,
+            139,
+            1968,
+            1543
+          ],
+          "angle": 0.9499999999999877,
+          "rows": 35,
+          "cols": 157,
+          "pitch_x": 12.1,
+          "pitch_y": 12.1,
+          "threshold": 0.467,
+          "uncertain": 479,
+          "fill": 0.547,
+          "grid_id": "jobin1586_52_p2"
+        },
+        {
+          "name": "n52_b3",
+          "box": [
+            98,
+            139,
+            1968,
+            1543
+          ],
+          "angle": 0.9499999999999877,
+          "rows": 9,
+          "cols": 157,
+          "pitch_x": 12.1,
+          "pitch_y": 12.1,
+          "threshold": 0.467,
+          "uncertain": 116,
+          "fill": 0.178,
+          "grid_id": "jobin1586_52_p3"
+        },
+        {
+          "name": "n52_b4",
+          "box": [
+            98,
+            139,
+            1968,
+            1543
+          ],
+          "angle": 0.9499999999999877,
+          "rows": 7,
+          "cols": 157,
+          "pitch_x": 12.1,
+          "pitch_y": 12.1,
+          "threshold": 0.467,
+          "uncertain": 73,
+          "fill": 0.037,
+          "grid_id": "jobin1586_52_p4"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n53",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n53/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3482
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n54",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n54/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1694
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n54_b1",
+          "box": [
+            0,
+            94,
+            1929,
+            1550
+          ],
+          "angle": 2.1499999999999835,
+          "rows": 45,
+          "cols": 164,
+          "pitch_x": 11.88,
+          "pitch_y": 11.88,
+          "threshold": 0.49,
+          "uncertain": 1088,
+          "fill": 0.513,
+          "grid_id": "jobin1586_54_p1"
+        },
+        {
+          "name": "n54_b2",
+          "box": [
+            0,
+            94,
+            1929,
+            1550
+          ],
+          "angle": 2.1499999999999835,
+          "rows": 7,
+          "cols": 163,
+          "pitch_x": 11.88,
+          "pitch_y": 11.88,
+          "threshold": 0.49,
+          "uncertain": 130,
+          "fill": 0.392,
+          "grid_id": "jobin1586_54_p2"
+        },
+        {
+          "name": "n54_b3",
+          "box": [
+            0,
+            94,
+            1929,
+            1550
+          ],
+          "angle": 2.1499999999999835,
+          "rows": 57,
+          "cols": 165,
+          "pitch_x": 11.88,
+          "pitch_y": 11.88,
+          "threshold": 0.49,
+          "uncertain": 1331,
+          "fill": 0.53,
+          "grid_id": "jobin1586_54_p3"
+        },
+        {
+          "name": "n54_b4",
+          "box": [
+            0,
+            94,
+            1929,
+            1550
+          ],
+          "angle": 2.1499999999999835,
+          "rows": 8,
+          "cols": 165,
+          "pitch_x": 11.88,
+          "pitch_y": 11.88,
+          "threshold": 0.49,
+          "uncertain": 52,
+          "fill": 0.058,
+          "grid_id": "jobin1586_54_p4"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n55",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n55/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3482
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/jobin1586/n55.jpg', '/tmp/sjonabok-editions/jobin1586/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n56",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n56/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1694
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n56_b1",
+          "box": [
+            71,
+            144,
+            1906,
+            1547
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 19,
+          "cols": 155,
+          "pitch_x": 11.96,
+          "pitch_y": 11.96,
+          "threshold": 0.427,
+          "uncertain": 296,
+          "fill": 0.509,
+          "grid_id": "jobin1586_56_p1"
+        },
+        {
+          "name": "n56_b2",
+          "box": [
+            71,
+            144,
+            1906,
+            1547
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 94,
+          "cols": 155,
+          "pitch_x": 11.96,
+          "pitch_y": 11.96,
+          "threshold": 0.427,
+          "uncertain": 1418,
+          "fill": 0.554,
+          "grid_id": "jobin1586_56_p2"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n57",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n57/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3482
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n58",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n58/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1694
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n58_b1",
+          "box": [
+            71,
+            147,
+            1910,
+            1552
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 13,
+          "cols": 157,
+          "pitch_x": 11.89,
+          "pitch_y": 11.89,
+          "threshold": 0.439,
+          "uncertain": 179,
+          "fill": 0.679,
+          "grid_id": "jobin1586_58_p1"
+        },
+        {
+          "name": "n58_b2",
+          "box": [
+            71,
+            147,
+            1910,
+            1552
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 44,
+          "cols": 157,
+          "pitch_x": 11.89,
+          "pitch_y": 11.89,
+          "threshold": 0.439,
+          "uncertain": 688,
+          "fill": 0.535,
+          "grid_id": "jobin1586_58_p2"
+        },
+        {
+          "name": "n58_b3",
+          "box": [
+            71,
+            147,
+            1910,
+            1552
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 26,
+          "cols": 156,
+          "pitch_x": 11.89,
+          "pitch_y": 11.89,
+          "threshold": 0.439,
+          "uncertain": 321,
+          "fill": 0.461,
+          "grid_id": "jobin1586_58_p3"
+        },
+        {
+          "name": "n58_b4",
+          "box": [
+            71,
+            147,
+            1910,
+            1552
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 15,
+          "cols": 156,
+          "pitch_x": 11.89,
+          "pitch_y": 11.89,
+          "threshold": 0.439,
+          "uncertain": 311,
+          "fill": 0.622,
+          "grid_id": "jobin1586_58_p4"
+        },
+        {
+          "name": "n58_b5",
+          "box": [
+            71,
+            147,
+            1910,
+            1552
+          ],
+          "angle": 0.6499999999999888,
+          "rows": 7,
+          "cols": 157,
+          "pitch_x": 11.89,
+          "pitch_y": 11.89,
+          "threshold": 0.439,
+          "uncertain": 37,
+          "fill": 0.043,
+          "grid_id": "jobin1586_58_p5"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n59",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n59/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3462
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/jobin1586/n59.jpg', '/tmp/sjonabok-editions/jobin1586/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n60",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n60/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1691
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n60_b1",
+          "box": [
+            84,
+            114,
+            1942,
+            1523
+          ],
+          "angle": 0.9999999999999876,
+          "rows": 34,
+          "cols": 156,
+          "pitch_x": 12.08,
+          "pitch_y": 12.08,
+          "threshold": 0.455,
+          "uncertain": 408,
+          "fill": 0.48,
+          "grid_id": "jobin1586_60_p1"
+        },
+        {
+          "name": "n60_b2",
+          "box": [
+            84,
+            114,
+            1942,
+            1523
+          ],
+          "angle": 0.9999999999999876,
+          "rows": 29,
+          "cols": 156,
+          "pitch_x": 12.08,
+          "pitch_y": 12.08,
+          "threshold": 0.455,
+          "uncertain": 101,
+          "fill": 0.54,
+          "grid_id": "jobin1586_60_p2"
+        },
+        {
+          "name": "n60_b3",
+          "box": [
+            84,
+            114,
+            1942,
+            1523
+          ],
+          "angle": 0.9999999999999876,
+          "rows": 42,
+          "cols": 156,
+          "pitch_x": 12.08,
+          "pitch_y": 12.08,
+          "threshold": 0.455,
+          "uncertain": 685,
+          "fill": 0.476,
+          "grid_id": "jobin1586_60_p3"
+        },
+        {
+          "name": "n60_b4",
+          "box": [
+            84,
+            114,
+            1942,
+            1523
+          ],
+          "angle": 0.9999999999999876,
+          "rows": 6,
+          "cols": 156,
+          "pitch_x": 12.08,
+          "pitch_y": 12.08,
+          "threshold": 0.455,
+          "uncertain": 28,
+          "fill": 0.028,
+          "grid_id": "jobin1586_60_p4"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n61",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n61/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3462
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n62",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n62/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n62_b1",
+          "box": [
+            82,
+            86,
+            1921,
+            1430
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 56,
+          "cols": 154,
+          "pitch_x": 12.47,
+          "pitch_y": 12.47,
+          "threshold": 0.463,
+          "uncertain": 715,
+          "fill": 0.508,
+          "grid_id": "jobin1586_62_p1"
+        },
+        {
+          "name": "n62_b2",
+          "box": [
+            82,
+            86,
+            1921,
+            1430
+          ],
+          "angle": -0.4500000000000073,
+          "rows": 45,
+          "cols": 153,
+          "pitch_x": 12.47,
+          "pitch_y": 12.47,
+          "threshold": 0.463,
+          "uncertain": 543,
+          "fill": 0.499,
+          "grid_id": "jobin1586_62_p2"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n63",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n63/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3462
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n64",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n64/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n64_b1",
+          "box": [
+            100,
+            114,
+            1933,
+            1496
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 14,
+          "cols": 153,
+          "pitch_x": 12.05,
+          "pitch_y": 12.05,
+          "threshold": 0.459,
+          "uncertain": 235,
+          "fill": 0.446,
+          "grid_id": "jobin1586_64_p1"
+        },
+        {
+          "name": "n64_b2",
+          "box": [
+            100,
+            114,
+            1933,
+            1496
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 13,
+          "cols": 154,
+          "pitch_x": 12.05,
+          "pitch_y": 12.05,
+          "threshold": 0.459,
+          "uncertain": 118,
+          "fill": 0.343,
+          "grid_id": "jobin1586_64_p2"
+        },
+        {
+          "name": "n64_b3",
+          "box": [
+            100,
+            114,
+            1933,
+            1496
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 14,
+          "cols": 154,
+          "pitch_x": 12.05,
+          "pitch_y": 12.05,
+          "threshold": 0.459,
+          "uncertain": 240,
+          "fill": 0.564,
+          "grid_id": "jobin1586_64_p3"
+        },
+        {
+          "name": "n64_b4",
+          "box": [
+            100,
+            114,
+            1933,
+            1496
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 16,
+          "cols": 154,
+          "pitch_x": 12.05,
+          "pitch_y": 12.05,
+          "threshold": 0.459,
+          "uncertain": 111,
+          "fill": 0.427,
+          "grid_id": "jobin1586_64_p4"
+        },
+        {
+          "name": "n64_b5",
+          "box": [
+            100,
+            114,
+            1933,
+            1496
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 15,
+          "cols": 154,
+          "pitch_x": 12.05,
+          "pitch_y": 12.05,
+          "threshold": 0.459,
+          "uncertain": 115,
+          "fill": 0.548,
+          "grid_id": "jobin1586_64_p5"
+        },
+        {
+          "name": "n64_b6",
+          "box": [
+            100,
+            114,
+            1933,
+            1496
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 25,
+          "cols": 154,
+          "pitch_x": 12.05,
+          "pitch_y": 12.05,
+          "threshold": 0.459,
+          "uncertain": 873,
+          "fill": 0.465,
+          "grid_id": "jobin1586_64_p6"
+        },
+        {
+          "name": "n64_b7",
+          "box": [
+            100,
+            114,
+            1933,
+            1496
+          ],
+          "angle": -0.3000000000000078,
+          "rows": 5,
+          "cols": 154,
+          "pitch_x": 12.05,
+          "pitch_y": 12.05,
+          "threshold": 0.459,
+          "uncertain": 10,
+          "fill": 0.018,
+          "grid_id": "jobin1586_64_p7"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n65",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n65/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3462
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n66",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n66/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n66_b1",
+          "box": [
+            118,
+            137,
+            1978,
+            1522
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 4,
+          "cols": 157,
+          "pitch_x": 11.93,
+          "pitch_y": 11.93,
+          "threshold": 0.49,
+          "uncertain": 79,
+          "fill": 0.288,
+          "grid_id": "jobin1586_66_p1"
+        },
+        {
+          "name": "n66_b2",
+          "box": [
+            118,
+            137,
+            1978,
+            1522
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 40,
+          "cols": 157,
+          "pitch_x": 11.93,
+          "pitch_y": 11.93,
+          "threshold": 0.49,
+          "uncertain": 298,
+          "fill": 0.465,
+          "grid_id": "jobin1586_66_p2"
+        },
+        {
+          "name": "n66_b3",
+          "box": [
+            118,
+            137,
+            1978,
+            1522
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 31,
+          "cols": 157,
+          "pitch_x": 11.93,
+          "pitch_y": 11.93,
+          "threshold": 0.49,
+          "uncertain": 477,
+          "fill": 0.512,
+          "grid_id": "jobin1586_66_p3"
+        },
+        {
+          "name": "n66_b4",
+          "box": [
+            118,
+            137,
+            1978,
+            1522
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 24,
+          "cols": 156,
+          "pitch_x": 11.93,
+          "pitch_y": 11.93,
+          "threshold": 0.49,
+          "uncertain": 239,
+          "fill": 0.477,
+          "grid_id": "jobin1586_66_p4"
+        },
+        {
+          "name": "n66_b5",
+          "box": [
+            118,
+            137,
+            1978,
+            1522
+          ],
+          "angle": 0.29999999999999005,
+          "rows": 7,
+          "cols": 157,
+          "pitch_x": 11.93,
+          "pitch_y": 11.93,
+          "threshold": 0.49,
+          "uncertain": 18,
+          "fill": 0.023,
+          "grid_id": "jobin1586_66_p5"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n67",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n67/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3462
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n68",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n68/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n68_b1",
+          "box": [
+            107,
+            111,
+            1948,
+            1505
+          ],
+          "angle": 1.0999999999999872,
+          "rows": 115,
+          "cols": 157,
+          "pitch_x": 11.87,
+          "pitch_y": 11.87,
+          "threshold": 0.498,
+          "uncertain": 2290,
+          "fill": 0.438,
+          "grid_id": "jobin1586_68_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n69",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n69/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3462
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n70",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n70/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n70_b1",
+          "box": [
+            116,
+            115,
+            1955,
+            1504
+          ],
+          "angle": -0.5500000000000069,
+          "rows": 113,
+          "cols": 155,
+          "pitch_x": 11.95,
+          "pitch_y": 11.95,
+          "threshold": 0.447,
+          "uncertain": 1660,
+          "fill": 0.464,
+          "grid_id": "jobin1586_70_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n71",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n71/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3430
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n72",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n72/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n72_b1",
+          "box": [
+            100,
+            94,
+            1922,
+            1457
+          ],
+          "angle": -0.800000000000006,
+          "rows": 50,
+          "cols": 152,
+          "pitch_x": 12.23,
+          "pitch_y": 12.23,
+          "threshold": 0.443,
+          "uncertain": 1141,
+          "fill": 0.496,
+          "grid_id": "jobin1586_72_p1"
+        },
+        {
+          "name": "n72_b2",
+          "box": [
+            100,
+            94,
+            1922,
+            1457
+          ],
+          "angle": -0.800000000000006,
+          "rows": 15,
+          "cols": 151,
+          "pitch_x": 12.23,
+          "pitch_y": 12.23,
+          "threshold": 0.443,
+          "uncertain": 115,
+          "fill": 0.526,
+          "grid_id": "jobin1586_72_p2"
+        },
+        {
+          "name": "n72_b3",
+          "box": [
+            100,
+            94,
+            1922,
+            1457
+          ],
+          "angle": -0.800000000000006,
+          "rows": 41,
+          "cols": 152,
+          "pitch_x": 12.23,
+          "pitch_y": 12.23,
+          "threshold": 0.443,
+          "uncertain": 644,
+          "fill": 0.407,
+          "grid_id": "jobin1586_72_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n73",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n73/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3430
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n74",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n74/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n74_b1",
+          "box": [
+            103,
+            85,
+            1933,
+            1456
+          ],
+          "angle": -1.1500000000000048,
+          "rows": 41,
+          "cols": 155,
+          "pitch_x": 11.93,
+          "pitch_y": 11.93,
+          "threshold": 0.463,
+          "uncertain": 567,
+          "fill": 0.52,
+          "grid_id": "jobin1586_74_p1"
+        },
+        {
+          "name": "n74_b2",
+          "box": [
+            103,
+            85,
+            1933,
+            1456
+          ],
+          "angle": -1.1500000000000048,
+          "rows": 42,
+          "cols": 155,
+          "pitch_x": 11.93,
+          "pitch_y": 11.93,
+          "threshold": 0.463,
+          "uncertain": 366,
+          "fill": 0.542,
+          "grid_id": "jobin1586_74_p2"
+        },
+        {
+          "name": "n74_b3",
+          "box": [
+            103,
+            85,
+            1933,
+            1456
+          ],
+          "angle": -1.1500000000000048,
+          "rows": 27,
+          "cols": 155,
+          "pitch_x": 11.93,
+          "pitch_y": 11.93,
+          "threshold": 0.463,
+          "uncertain": 350,
+          "fill": 0.41,
+          "grid_id": "jobin1586_74_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n75",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n75/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3430
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n76",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n76/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n76_b1",
+          "box": [
+            119,
+            112,
+            1942,
+            1479
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 22,
+          "cols": 151,
+          "pitch_x": 11.98,
+          "pitch_y": 11.98,
+          "threshold": 0.467,
+          "uncertain": 315,
+          "fill": 0.374,
+          "grid_id": "jobin1586_76_p1"
+        },
+        {
+          "name": "n76_b2",
+          "box": [
+            119,
+            112,
+            1942,
+            1479
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 41,
+          "cols": 152,
+          "pitch_x": 11.98,
+          "pitch_y": 11.98,
+          "threshold": 0.467,
+          "uncertain": 279,
+          "fill": 0.354,
+          "grid_id": "jobin1586_76_p2"
+        },
+        {
+          "name": "n76_b3",
+          "box": [
+            119,
+            112,
+            1942,
+            1479
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 20,
+          "cols": 152,
+          "pitch_x": 11.98,
+          "pitch_y": 11.98,
+          "threshold": 0.467,
+          "uncertain": 240,
+          "fill": 0.333,
+          "grid_id": "jobin1586_76_p3"
+        },
+        {
+          "name": "n76_b4",
+          "box": [
+            119,
+            112,
+            1942,
+            1479
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 23,
+          "cols": 153,
+          "pitch_x": 11.98,
+          "pitch_y": 11.98,
+          "threshold": 0.467,
+          "uncertain": 543,
+          "fill": 0.381,
+          "grid_id": "jobin1586_76_p4"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n77",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n77/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3379
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n78",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n78/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n78_b1",
+          "box": [
+            84,
+            92,
+            1911,
+            1465
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 12,
+          "cols": 154,
+          "pitch_x": 12.03,
+          "pitch_y": 12.03,
+          "threshold": 0.435,
+          "uncertain": 169,
+          "fill": 0.478,
+          "grid_id": "jobin1586_78_p1"
+        },
+        {
+          "name": "n78_b2",
+          "box": [
+            84,
+            92,
+            1911,
+            1465
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 27,
+          "cols": 153,
+          "pitch_x": 12.03,
+          "pitch_y": 12.03,
+          "threshold": 0.435,
+          "uncertain": 271,
+          "fill": 0.48,
+          "grid_id": "jobin1586_78_p2"
+        },
+        {
+          "name": "n78_b3",
+          "box": [
+            84,
+            92,
+            1911,
+            1465
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 37,
+          "cols": 154,
+          "pitch_x": 12.03,
+          "pitch_y": 12.03,
+          "threshold": 0.435,
+          "uncertain": 344,
+          "fill": 0.471,
+          "grid_id": "jobin1586_78_p3"
+        },
+        {
+          "name": "n78_b4",
+          "box": [
+            84,
+            92,
+            1911,
+            1465
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 28,
+          "cols": 153,
+          "pitch_x": 12.03,
+          "pitch_y": 12.03,
+          "threshold": 0.435,
+          "uncertain": 405,
+          "fill": 0.542,
+          "grid_id": "jobin1586_78_p4"
+        },
+        {
+          "name": "n78_b5",
+          "box": [
+            84,
+            92,
+            1911,
+            1465
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 5,
+          "cols": 154,
+          "pitch_x": 12.03,
+          "pitch_y": 12.03,
+          "threshold": 0.435,
+          "uncertain": 3,
+          "fill": 0.013,
+          "grid_id": "jobin1586_78_p5"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n79",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n79/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3457
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n80",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n80/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n80_b1",
+          "box": [
+            105,
+            97,
+            1940,
+            1467
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 21,
+          "cols": 155,
+          "pitch_x": 11.94,
+          "pitch_y": 11.94,
+          "threshold": 0.471,
+          "uncertain": 261,
+          "fill": 0.541,
+          "grid_id": "jobin1586_80_p1"
+        },
+        {
+          "name": "n80_b2",
+          "box": [
+            105,
+            97,
+            1940,
+            1467
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 81,
+          "cols": 155,
+          "pitch_x": 11.94,
+          "pitch_y": 11.94,
+          "threshold": 0.471,
+          "uncertain": 1124,
+          "fill": 0.409,
+          "grid_id": "jobin1586_80_p2"
+        },
+        {
+          "name": "n80_b3",
+          "box": [
+            105,
+            97,
+            1940,
+            1467
+          ],
+          "angle": -0.7000000000000064,
+          "rows": 6,
+          "cols": 155,
+          "pitch_x": 11.94,
+          "pitch_y": 11.94,
+          "threshold": 0.471,
+          "uncertain": 42,
+          "fill": 0.023,
+          "grid_id": "jobin1586_80_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n81",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n81/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3457
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n82",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n82/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n82_b1",
+          "box": [
+            112,
+            115,
+            1939,
+            1488
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 113,
+          "cols": 154,
+          "pitch_x": 12.06,
+          "pitch_y": 12.06,
+          "threshold": 0.431,
+          "uncertain": 973,
+          "fill": 0.57,
+          "grid_id": "jobin1586_82_p1"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n83",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n83/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3452
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n84",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n84/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n84_b1",
+          "box": [
+            109,
+            107,
+            1976,
+            1462
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 91,
+          "cols": 156,
+          "pitch_x": 12.35,
+          "pitch_y": 12.35,
+          "threshold": 0.443,
+          "uncertain": 2004,
+          "fill": 0.477,
+          "grid_id": "jobin1586_84_p1"
+        },
+        {
+          "name": "n84_b2",
+          "box": [
+            109,
+            107,
+            1976,
+            1462
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 16,
+          "cols": 157,
+          "pitch_x": 12.35,
+          "pitch_y": 12.35,
+          "threshold": 0.443,
+          "uncertain": 317,
+          "fill": 0.485,
+          "grid_id": "jobin1586_84_p2"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n85",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n85/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3438
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n86",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n86/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n86_b1",
+          "box": [
+            115,
+            113,
+            1931,
+            1473
+          ],
+          "angle": -0.250000000000008,
+          "rows": 90,
+          "cols": 152,
+          "pitch_x": 12.13,
+          "pitch_y": 12.13,
+          "threshold": 0.502,
+          "uncertain": 2825,
+          "fill": 0.472,
+          "grid_id": "jobin1586_86_p1"
+        },
+        {
+          "name": "n86_b2",
+          "box": [
+            115,
+            113,
+            1931,
+            1473
+          ],
+          "angle": -0.250000000000008,
+          "rows": 12,
+          "cols": 153,
+          "pitch_x": 12.13,
+          "pitch_y": 12.13,
+          "threshold": 0.502,
+          "uncertain": 420,
+          "fill": 0.539,
+          "grid_id": "jobin1586_86_p2"
+        },
+        {
+          "name": "n86_b3",
+          "box": [
+            115,
+            113,
+            1931,
+            1473
+          ],
+          "angle": -0.250000000000008,
+          "rows": 6,
+          "cols": 153,
+          "pitch_x": 12.13,
+          "pitch_y": 12.13,
+          "threshold": 0.502,
+          "uncertain": 27,
+          "fill": 0.021,
+          "grid_id": "jobin1586_86_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n87",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n87/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3379
+      ],
+      "candidates": [
+        {
+          "name": "n87_b1",
+          "box": [
+            3902,
+            219,
+            4267,
+            2613
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 95,
+          "cols": 13,
+          "pitch_x": 25.3,
+          "pitch_y": 25.3,
+          "threshold": 0.635,
+          "uncertain": 343,
+          "fill": 0.239
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n88",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n88/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n88_b1",
+          "box": [
+            96,
+            82,
+            1917,
+            1467
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 93,
+          "cols": 154,
+          "pitch_x": 12.01,
+          "pitch_y": 12.01,
+          "threshold": 0.502,
+          "uncertain": 2546,
+          "fill": 0.464,
+          "grid_id": "jobin1586_88_p1"
+        },
+        {
+          "name": "n88_b2",
+          "box": [
+            96,
+            82,
+            1917,
+            1467
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 9,
+          "cols": 153,
+          "pitch_x": 12.01,
+          "pitch_y": 12.01,
+          "threshold": 0.502,
+          "uncertain": 175,
+          "fill": 0.512,
+          "grid_id": "jobin1586_88_p2"
+        },
+        {
+          "name": "n88_b3",
+          "box": [
+            96,
+            82,
+            1917,
+            1467
+          ],
+          "angle": -0.35000000000000764,
+          "rows": 6,
+          "cols": 154,
+          "pitch_x": 12.01,
+          "pitch_y": 12.01,
+          "threshold": 0.502,
+          "uncertain": 14,
+          "fill": 0.017,
+          "grid_id": "jobin1586_88_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n89",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n89/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3379
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n90",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n90/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n90_b1",
+          "box": [
+            117,
+            91,
+            1951,
+            1464
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 91,
+          "cols": 154,
+          "pitch_x": 11.98,
+          "pitch_y": 11.98,
+          "threshold": 0.498,
+          "uncertain": 2105,
+          "fill": 0.449,
+          "grid_id": "jobin1586_90_p1"
+        },
+        {
+          "name": "n90_b2",
+          "box": [
+            117,
+            91,
+            1951,
+            1464
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 12,
+          "cols": 154,
+          "pitch_x": 11.98,
+          "pitch_y": 11.98,
+          "threshold": 0.498,
+          "uncertain": 244,
+          "fill": 0.463,
+          "grid_id": "jobin1586_90_p2"
+        },
+        {
+          "name": "n90_b3",
+          "box": [
+            117,
+            91,
+            1951,
+            1464
+          ],
+          "angle": -0.6000000000000068,
+          "rows": 6,
+          "cols": 154,
+          "pitch_x": 11.98,
+          "pitch_y": 11.98,
+          "threshold": 0.498,
+          "uncertain": 54,
+          "fill": 0.063,
+          "grid_id": "jobin1586_90_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n91",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n91/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3427
+      ],
+      "status": "incomplete",
+      "error": "Command '['python', '/workspace/sjonabok/books/woodcut.py', '/tmp/sjonabok-editions/jobin1586/n91.jpg', '/tmp/sjonabok-editions/jobin1586/drafts']' timed out after 22 seconds",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n92",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n92/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n92_b1",
+          "box": [
+            128,
+            99,
+            1970,
+            1478
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 40,
+          "cols": 156,
+          "pitch_x": 11.95,
+          "pitch_y": 11.95,
+          "threshold": 0.51,
+          "uncertain": 1146,
+          "fill": 0.541,
+          "grid_id": "jobin1586_92_p1"
+        },
+        {
+          "name": "n92_b2",
+          "box": [
+            128,
+            99,
+            1970,
+            1478
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 65,
+          "cols": 156,
+          "pitch_x": 11.95,
+          "pitch_y": 11.95,
+          "threshold": 0.51,
+          "uncertain": 1753,
+          "fill": 0.468,
+          "grid_id": "jobin1586_92_p2"
+        },
+        {
+          "name": "n92_b3",
+          "box": [
+            128,
+            99,
+            1970,
+            1478
+          ],
+          "angle": -0.9000000000000057,
+          "rows": 5,
+          "cols": 156,
+          "pitch_x": 11.95,
+          "pitch_y": 11.95,
+          "threshold": 0.51,
+          "uncertain": 8,
+          "fill": 0.001,
+          "grid_id": "jobin1586_92_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n93",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n93/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3427
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n94",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n94/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n94_b1",
+          "box": [
+            103,
+            99,
+            1922,
+            1444
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 20,
+          "cols": 155,
+          "pitch_x": 11.87,
+          "pitch_y": 11.87,
+          "threshold": 0.498,
+          "uncertain": 477,
+          "fill": 0.494,
+          "grid_id": "jobin1586_94_p1"
+        },
+        {
+          "name": "n94_b2",
+          "box": [
+            103,
+            99,
+            1922,
+            1444
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 19,
+          "cols": 154,
+          "pitch_x": 11.87,
+          "pitch_y": 11.87,
+          "threshold": 0.498,
+          "uncertain": 154,
+          "fill": 0.521,
+          "grid_id": "jobin1586_94_p2"
+        },
+        {
+          "name": "n94_b3",
+          "box": [
+            103,
+            99,
+            1922,
+            1444
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 62,
+          "cols": 156,
+          "pitch_x": 11.87,
+          "pitch_y": 11.87,
+          "threshold": 0.498,
+          "uncertain": 1361,
+          "fill": 0.51,
+          "grid_id": "jobin1586_94_p3"
+        },
+        {
+          "name": "n94_b4",
+          "box": [
+            103,
+            99,
+            1922,
+            1444
+          ],
+          "angle": -0.20000000000000817,
+          "rows": 4,
+          "cols": 156,
+          "pitch_x": 11.87,
+          "pitch_y": 11.87,
+          "threshold": 0.498,
+          "uncertain": 8,
+          "fill": 0.018,
+          "grid_id": "jobin1586_94_p4"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n95",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n95/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3427
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n96",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n96/mode/1up",
+      "request_scale": 4,
+      "scan_dimensions": [
+        2134,
+        1682
+      ],
+      "status": "first-pass grid available",
+      "candidates": [
+        {
+          "name": "n96_b1",
+          "box": [
+            0,
+            80,
+            1899,
+            1627
+          ],
+          "angle": -1.0000000000000053,
+          "rows": 62,
+          "cols": 161,
+          "pitch_x": 11.91,
+          "pitch_y": 11.91,
+          "threshold": 0.486,
+          "uncertain": 880,
+          "fill": 0.542,
+          "grid_id": "jobin1586_96_p1"
+        },
+        {
+          "name": "n96_b2",
+          "box": [
+            0,
+            80,
+            1899,
+            1627
+          ],
+          "angle": -1.0000000000000053,
+          "rows": 28,
+          "cols": 161,
+          "pitch_x": 11.91,
+          "pitch_y": 11.91,
+          "threshold": 0.486,
+          "uncertain": 328,
+          "fill": 0.431,
+          "grid_id": "jobin1586_96_p2"
+        },
+        {
+          "name": "n96_b3",
+          "box": [
+            0,
+            80,
+            1899,
+            1627
+          ],
+          "angle": -1.0000000000000053,
+          "rows": 36,
+          "cols": 161,
+          "pitch_x": 11.91,
+          "pitch_y": 11.91,
+          "threshold": 0.486,
+          "uncertain": 912,
+          "fill": 0.36,
+          "grid_id": "jobin1586_96_p3"
+        }
+      ],
+      "selection": "design page"
+    },
+    {
+      "page": "n97",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n97/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3427
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n98",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n98/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3364
+      ],
+      "candidates": [
+        {
+          "name": "n98_b1",
+          "box": [
+            230,
+            217,
+            3843,
+            2855
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 70,
+          "cols": 154,
+          "pitch_x": 23.82,
+          "pitch_y": 23.82,
+          "threshold": 0.482,
+          "uncertain": 1073,
+          "fill": 0.438,
+          "grid_id": "jobin1586_98_p1"
+        },
+        {
+          "name": "n98_b2",
+          "box": [
+            230,
+            217,
+            3843,
+            2855
+          ],
+          "angle": -8.881784197001252e-15,
+          "rows": 33,
+          "cols": 153,
+          "pitch_x": 23.82,
+          "pitch_y": 23.82,
+          "threshold": 0.482,
+          "uncertain": 523,
+          "fill": 0.482,
+          "grid_id": "jobin1586_98_p2"
+        }
+      ],
+      "status": "first-pass grid available",
+      "selection": "design page"
+    },
+    {
+      "page": "n99",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n99/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3427
+      ],
+      "candidates": [
+        {
+          "name": "n99_b1",
+          "box": [
+            551,
+            1535,
+            4267,
+            2998
+          ],
+          "angle": 2.4999999999999822,
+          "rows": 79,
+          "cols": 200,
+          "pitch_x": 18.47,
+          "pitch_y": 18.47,
+          "threshold": 0.722,
+          "uncertain": 6177,
+          "fill": 0.414
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n100",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n100/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3385
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n101",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n101/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3427
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n102",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n102/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3430
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n103",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n103/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        4267,
+        3315
+      ],
+      "candidates": [
+        {
+          "name": "n103_b1",
+          "box": [
+            71,
+            58,
+            3753,
+            3266
+          ],
+          "angle": 0.1999999999999904,
+          "rows": 204,
+          "cols": 235,
+          "pitch_x": 15.68,
+          "pitch_y": 15.68,
+          "threshold": 0.6,
+          "uncertain": 16308,
+          "fill": 0.458
+        }
+      ],
+      "status": "candidate",
+      "selection": "excluded after page review"
+    },
+    {
+      "page": "n104",
+      "scan_page_type": "Normal",
+      "source": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j/page/n104/mode/1up",
+      "request_scale": 2,
+      "scan_dimensions": [
+        1,
+        1
+      ],
+      "candidates": [],
+      "status": "no automatic grid",
+      "selection": "excluded after page review"
+    }
+  ]
+}

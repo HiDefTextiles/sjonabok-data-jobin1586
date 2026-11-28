@@ -1,0 +1,11 @@
+# New kuenstlichs Modelbuch von allerhand artlichen und gerechten Moedeln auff der Laden zuwircken oder mit der Zopffnot Creutz und Judenstich und anderer gewonlicher weisz zumachen (1586)
+
+The [draft TXT gallery](https://hideftextiles.github.io/sjonabok-data-jobin1586/) contains 145 draft grids from 45 pages. The first-pass report covers all 105 scan pages. Candidate grid fit and motif boundaries still need review.
+
+The BnF dates this copy to 1586. The Internet Archive date field says 1596. Jobin is credited as printer or publisher. Compare with Jobin 1600.
+
+[Scan and copy IDs](books/scans.csv) identify each physical copy and its scan. [Chart source links](books/chart_sources.csv) attach readings to the source page. Future scans of this edition can be added to the same tables using a different scan ID.
+
+We read the [Internet Archive scan](https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j) through its page download endpoint, generally requesting scale 2. The [coverage ledger](metadata/coverage.json) records actual resolutions, exclusions and reader results. The [Sjónabók woodcut reader](https://github.com/HiDefTextiles/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/books/woodcut.py) produced counted-grid candidates. Where used, the line-drawing reader sampled outlines onto a 120-cell-wide grid, which is an approximation. The chart ledger identifies the layout per grid.
+
+Public-domain designs. Source scans linked only. [Holding institution record](https://gallica.bnf.fr/ark:/12148/bpt6k1510853j).

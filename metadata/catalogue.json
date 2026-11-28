@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "dataset": "sjonabok-data-jobin1586",
+  "source_url": "https://gallica.bnf.fr/ark:/12148/bpt6k1510853j",
+  "object": {
+    "code": "jobin1586",
+    "title": "New kuenstlichs Modelbuch von allerhand artlichen und gerechten Moedeln auff der Laden zuwircken oder mit der Zopffnot Creutz und Judenstich und anderer gewonlicher weisz zumachen",
+    "author": "",
+    "publisher": "Bernhard Jobin",
+    "place": "Strasbourg",
+    "year": 1586,
+    "first_edition": 1579,
+    "holder": "Bibliothèque nationale de France",
+    "accession": "bpt6k1510853j",
+    "record_url": "https://gallica.bnf.fr/ark:/12148/bpt6k1510853j",
+    "rights": "Public-domain designs. Source scans linked only.",
+    "kind": "printed pattern book (woodcut)",
+    "status": "First pass · 145 draft grids",
+    "work_group": "jobin-modelbuch",
+    "notes": "The BnF dates this copy to 1586. The Internet Archive date field says 1596. Jobin is credited as printer or publisher. Compare with Jobin 1600."
+  },
+  "overview": {
+    "archive_page_count": 105,
+    "eligible_design_pages": 45,
+    "archive_date_as_listed": "1596"
+  },
+  "references": [],
+  "provenance": [],
+  "exhibition_history": [],
+  "catalogue_raisonne": [],
+  "linked_records": [
+    {
+      "url": "https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j",
+      "role": "exact source scan"
+    }
+  ]
+}
