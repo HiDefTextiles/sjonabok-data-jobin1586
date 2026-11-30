@@ -9,3 +9,7 @@ The BnF dates this copy to 1586. The Internet Archive date field says 1596. Jobi
 We read the [Internet Archive scan](https://archive.org/details/jobin-1586-new-kuenstlichs-bpt-6k-1510853j) through its page download endpoint, generally requesting scale 2. The [coverage ledger](metadata/coverage.json) records actual resolutions, exclusions and reader results. The [Sjónabók woodcut reader](https://github.com/HiDefTextiles/Sjonabok/tree/b4368ee4e7b0c33dd8102c4bd26c2a6f9b82f720/books/woodcut.py) produced counted-grid candidates. Where used, the line-drawing reader sampled outlines onto a 120-cell-wide grid, which is an approximation. The chart ledger identifies the layout per grid.
 
 Public-domain designs. Source scans linked only. [Holding institution record](https://gallica.bnf.fr/ark:/12148/bpt6k1510853j).
+
+## CEPR reconstruction matches
+
+The [plate index](books/cepr-plate-index.csv) lists every plate in *Design Elements of Renaissance Embroidery*, vol. 1 with a `[J]` label and links visually verified matches in the 1586 and 1600 editions to their source scans. The creator label can occur several times on one plate. Each match describes the region checked. The CEPR bibliography cites Jobin witnesses from other years as well, so these correspondences establish shared designs across editions. The specific copy CEPR used for each design is unverified.
