@@ -1,6 +1,6 @@
 # New kuenstlichs Modelbuch von allerhand artlichen und gerechten Moedeln auff der Laden zuwircken oder mit der Zopffnot Creutz und Judenstich und anderer gewonlicher weisz zumachen (1586)
 
-The [draft TXT gallery](https://sjonabok.github.io/sjonabok-data-jobin1586/) contains 145 draft grids from 45 pages. The first-pass report covers all 105 scan pages. Candidate grid fit and motif boundaries still need review.
+The [draft TXT gallery](https://sjonabok.github.io/data-jobin1586/) contains 145 draft grids from 45 pages. The first-pass report covers all 105 scan pages. Candidate grid fit and motif boundaries still need review.
 
 The BnF dates this copy to 1586. The Internet Archive date field says 1596. Jobin is credited as printer or publisher. Compare with Jobin 1600.
 
